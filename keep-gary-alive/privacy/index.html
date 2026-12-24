@@ -26,13 +26,15 @@ a{color:#1a5fb4}
 <ul>
 <li>There is no account. We do not ask for your name, e-mail address or phone number.</li>
 <li>The Game shows ads through Google AdMob. It uses Google Firebase to count how it is played and to report crashes.</li>
-<li>In the European Economic Area (EEA), the United Kingdom and Switzerland we ask you before the first game. Unless you agree,
-  no usage statistics and no crash reports are sent.</li>
+<li>In the European Economic Area (EEA), the United Kingdom and Switzerland we ask you before the first game. If the question cannot be shown in time, the first game starts without it
+  and we ask again at the next start. Unless you agree, no usage statistics and no crash reports are sent.</li>
 <li>Saying no takes nothing away from the Game.</li>
 </ul>
 <h2>3. What stays on your device</h2>
-<p>Your best round, your answer about consent and a few counters (how many runs you have played, how rarely an ad is shown, whether you have
-dragged something yet) are saved on your device. Uninstalling the Game deletes them, unless your device's own backup keeps a copy.</p>
+<p>Your best round, your answer about consent and some counters and dates, such as how many runs you have played, how long you have played,
+how often an ad was shown, whether you have dragged something yet, when you first started the Game and when the Game asked for a rating,
+are saved on your device. Uninstalling the Game deletes them, unless your device's own backup keeps a copy.</p>
+<p>Google's software in the Game saves small files of its own on your device. The consent software does so before and when you answer, to keep your answer. The advertising software does so when ads start, also after you refuse. These files hold, for example, your consent status, the time of the first start, settings and random numbers that can identify this installation. They may be sent to Google when the consent message or an ad is requested. Refusing does not prevent this. If usage statistics and crash reports are active for you, the software for them saves files too. Some of them stay on your device after you withdraw your consent, until you uninstall the Game. On iPhone this software starts with the Game, so it may save files before you answer. Uninstalling the Game deletes them, with the same exception for backups.</p>
 <h2>4. What Google services collect</h2>
 <h3>4.1 Usage statistics: Google Firebase Analytics</h3>
 <p>If statistics are active for you (section 5), the Game sends:</p>
@@ -40,9 +42,11 @@ dragged something yet) are saved on your device. Uninstalling the Game deletes t
 <li><strong>Events in the Game:</strong> that you started a run, and which run since installation it was; how it ended (the round you reached, how long it took, what hit Gary, which
   object was involved and in which round you moved it, whether it was your best, whether you used "one more go", how smoothly the Game ran); that you
   left during a run or came back to it; how long it took you to drag something for the first time; whether an ad was offered, shown, watched to the end or not available;
+  that the Game asked Google Play to show its rating window, in which run and round, for which reason (a new best or not), and how many days after the first start;
   and that statistics may be collected</li>
-<li><strong>Events recorded automatically</strong>, such as the first start, sessions, updates of the Game, and ads shown or tapped</li>
+<li><strong>Events recorded automatically</strong>, such as the first start, sessions, updates and removal of the Game, and ads shown or tapped</li>
 <li><strong>Device information</strong>, such as model, operating system, language and version of the Game</li>
+<li><strong>Where the installation came from</strong>: on Android, Google Play may tell Firebase Analytics which link or campaign led you to the Game, and when you tapped it and started the installation</li>
 <li><strong>Approximate location</strong> (country or region), derived from your IP address. The Game does not ask for your precise location</li>
 <li><strong>A random identifier for this installation</strong></li>
 </ul>
@@ -59,12 +63,18 @@ software in the Game may collect and share:</p>
 <li><strong>Device identifiers</strong>, such as the advertising ID on Android, the advertising identifier on iPhone if you allow tracking, and app-level identifiers</li>
 <li><strong>IP address</strong>, which can be used to estimate your general location</li>
 <li><strong>Interactions</strong>, such as app launches, taps and video views, and which ads you saw</li>
+<li><strong>Topics of interest</strong>, which some Android versions derive from the apps you use, where Android still offers them</li>
 <li><strong>Diagnostics</strong>, such as crash logs, launch time, hang rate and energy use</li>
 </ul>
 <p>Google uses this data for advertising, analytics and fraud prevention.</p>
 <h3>4.4 Consent: Google User Messaging Platform</h3>
 <p>When it starts, the Game asks Google whether the law where you are requires your consent. If it does, this software shows the
-question and keeps your answer on your device.</p>
+question and keeps your answer on your device. For this your device connects to Google's servers, also to load the fonts of the
+message (Google Fonts), and Google receives your IP address and technical information about your device and the Game. This happens
+before you answer, because the question could not be shown otherwise.</p>
+<h3>4.5 Ratings: Google Play</h3>
+<p>On Android the Game may ask Google Play to show its own rating window. If you rate or review the Game there, you give that to Google Play, not to the
+Game, and your review is public on Google Play. The Game does not learn whether you rated it.</p>
 <p>All of this data is encrypted in transit.</p>
 <h2>5. Your choices</h2>
 <ul>
@@ -73,22 +83,23 @@ question and keeps your answer on your device.</p>
   be shown, for example because you are offline or it loads too slowly, it stays that way and we ask again at the next start.<ul>
 <li>Usage statistics and crash reports are sent only if your answer allows Google to store information on your device, to understand
   audiences through statistics and to develop and improve services.</li>
-<li>If you refuse, you may still see ads that are not based on your interests, or no ads.</li>
+<li>If you refuse, you may still see limited ads, which are not based on your interests, or no ads.</li>
 </ul>
 </li>
-<li><strong>Changing your answer:</strong> tap "Privacy choices" on the title screen. If you withdraw your consent, usage statistics and crash reports stop,
-  the identifier used for the statistics is reset, and crash reports that were not sent yet are deleted.
+<li><strong>Changing your answer:</strong> tap "Privacy choices" on the title screen. It is shown where Google tells the Game that you must have this choice. If you withdraw your consent, usage statistics and crash reports stop,
+  the identifier used for the statistics is reset, and crash reports still stored by the Game are deleted, at the latest when it next starts, unless you agree again before that; then they may be sent.
+  A crash report already handed over for sending, for example while your device was offline, may still be sent.
   What was done before stays lawful.</li>
 <li><strong>Elsewhere:</strong> usage statistics, crash reports and ads start once the Game knows that no consent is required. For usage statistics and
   crash reports, an answer you gave earlier still counts.</li>
-<li><strong>iPhone tracking question:</strong> the iPhone asks whether the Game may track you. If you say no, the advertising identifier is
+<li><strong>iPhone tracking question:</strong> the iPhone may ask whether the Game may track you. If you say no, or if it does not ask, the advertising identifier is
   not available to the ads. You can change this in Settings, Privacy &amp; Security, Tracking.</li>
 <li><strong>Android advertising ID:</strong> you can reset or delete it in your device's settings, under Google, Ads.</li>
 </ul>
 <h2>6. Legal basis (GDPR)</h2>
 <ul>
-<li><strong>Consent</strong> for usage statistics and crash reports, for storing and reading information on your device for ads, and for personalised ads.</li>
-<li><strong>Legitimate interest</strong>, where the law allows it without consent, in showing and measuring non-personalised ads and preventing fraud.</li>
+<li><strong>Consent</strong> for usage statistics and crash reports, for storing and reading information on your device for ads (except for the files described at the end of section 3), and for personalised ads.</li>
+<li><strong>Legitimate interest</strong>, where the law allows it without consent, in showing and measuring non-personalised and limited ads and preventing fraud, in asking for your choice and keeping it, and in saving on your device what the Game needs to work, such as your best round and when to show an ad or ask for a rating.</li>
 </ul>
 <h2>7. Who receives the data, and where</h2>
 <p>Google (Google Ireland Limited and Google LLC) and the advertising partners that take part in AdMob. For Firebase, Google processes data
@@ -108,7 +119,8 @@ limit it with the device settings in section 5.</p>
 <p>Depending on where you live you may have the right to see, correct, delete or move your data, to object to its use, to withdraw
 consent, and to complain to your data protection authority. In Hungary that is the NAIH (<a href="https://naih.hu">naih.hu</a>).</p>
 <p>Write to us at the address in section 1. Because we do not know who you are, we often cannot tell which statistics or crash reports are
-yours. Uninstalling the Game ends the collection and removes the identifier of this installation from your device.</p>
+yours. Uninstalling the Game ends the collection and removes the identifier of this installation from your device.
+On Android, if usage statistics are active for you, Google may still record that the Game was removed.</p>
 <h2>10. Children</h2>
 <p>The Game is not made for children under 13. We do not knowingly collect data from them. If you believe that a child's data was
 collected through the Game, please write to us.</p>
